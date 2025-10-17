@@ -1,0 +1,223 @@
+﻿<!DOCTYPE html>
+
+<html>
+<head>
+    <meta name="viewport" content="width=device-width" />
+    <title>Book Store</title>
+
+    <link rel="stylesheet" type="text/css" href="~/Content/Style.css">
+    <meta charset="UTF-8">
+    <title>Nhà sách ABC</title>
+    @Styles.Render("~/Content/Style.css");
+
+</head>
+<body>
+    <div>
+        @RenderBody()
+    </div>
+    <!-- Top bar -->
+    <div class="topbar">
+        <div class="container">
+            <div class="left">
+                <strong>Nhà sách ABC</strong> - Best Online Book Store
+            </div>
+            <div class="right">
+                <span>Hotline: <b>1800 123 456</b></span> |
+                <span>Email: <a href="mailto:abc@bookstore.vn">abc@bookstore.vn</a></span>
+            </div>
+        </div>
+    </div>
+
+    <!-- Header -->
+    <header>
+        <div class="container">
+            <div class="logo">
+                <img src="~/Images/Images/LOGO.jpg" alt="Logo Nhà sách ABC">
+            </div>
+            <div class="search">
+                <input type="text" placeholder="Tìm kiếm sách, tác giả...">
+                <button>Tìm</button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Navigation -->
+    <nav>
+        <div class="container">
+            <ul class="nav-links">
+                <li><a href="#" class="active">Trang chủ</a></li>
+                <li><a href="#">Giới thiệu</a></li>
+                <li><a href="#">Thể loại</a></li>
+                <li><a href="#">Tin tức</a></li>
+                <li><a href="#">Liên hệ</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Banner -->
+    <section class="banner">
+        <div class="container">
+            <div class="editor-choice">
+                <h2>OUR EDITOR CHOICE</h2>
+                <div class="book-row">
+                    <img src="~/Images/Images/Banner/banner1.jpg" alt="Banner 1">
+                    <img src="~/Images/Images/Banner/banner2.jpg" alt="Banner 2">
+                    <img src="~/Images/Images/Banner/banner3.jpg" alt="Banner 3">
+                    <img src="~/Images/Images/Banner/banner4.jpg" alt="Banner 4">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Promo bar -->
+    <div class="promo">
+        <div class="container">
+            SAVE 25% ON ALL ORDERS OVER 100.000₫ — USE CODE <b>PROMO25OFF</b>
+        </div>
+    </div>
+
+    <!-- Main content -->
+    <main class="container">
+        <!-- Sidebar trái -->
+        <aside class="sidebar left">
+            <h3>Danh mục sách</h3>
+            <ul>
+                <li><i><a href="#">Ngoại ngữ</a></i>
+                <li><i><a href="#">Công nghệ thông tin</a></i>
+                <li><i><a href="#">Luật</a></i>
+                <li><i><a href="#">Văn học</a></i>
+                <li><i><a href="#">Khoa học kỹ thuật</a></i>
+                <li><i><a href="#">Nông nghiệp</a></i>
+                <li><i><a href="#">Lịch sử, Địa lí</a></i>
+                <li><i><a href="#">Kinh tế</a></i>
+                <li><i><a href="#">Nghệ thuật sống</a></i>
+            </ul>
+
+            <h3>What’s New</h3>
+            <div class="whats-new">
+                <img src="~/Images/Images/News/news1.jpg" alt="Tin mới 1">
+                <p><a href="#">Những cuốn sách hay tháng 10</a></p>
+            </div>
+            <div class="whats-new">
+                <img src="~/Images/Images/News/news2.jpg" alt="Tin mới 2">
+                <p><a href="#">Tác phẩm kinh điển tái bản</a></p>
+            </div>
+        </aside>
+
+        <!-- Giữa: Sách mới -->
+        <section>
+            <p class="tieude">Sách mới</p>
+
+            <div class="danh-sach-san-pham">
+                <div class="sach">
+                    <p class="tensach">
+                        <a href="Chitietsanpham.html">Hướng dẫn tự học Photoshop CS (Photoshop 6.0)</a>
+                    </p>
+                    <img class="hinhsach" src="~/Images/Images/Sach/TH005.jpg" alt="Photoshop CS">
+                    <p class="dongia">Đơn giá: <span class="gia">50.000 VNĐ</span></p>
+                    <a href="#"><img class="nutchonmua" src="~/Images/Images/nut_chonmua.gif" alt="Chọn mua"></a>
+                </div>
+
+                <div class="sach">
+                    <p class="tensach">
+                        <a href="Chitietsanpham.html">Thủ Thuật Lập Trình Visual Basic 6</a>
+                    </p>
+                    <img class="hinhsach" src="~/Images/Images/Sach/TH008.jpg" alt="VB6">
+                    <p class="dongia">Đơn giá: <span class="gia">50.000 VNĐ</span></p>
+                    <a href="#"><img class="nutchonmua" src="~/Images/Images/nut_chonmua.gif" alt="Chọn mua"></a>
+                </div>
+
+                <div class="sach">
+                    <p class="tensach">
+                        <a href="Chitietsanpham.html">Quản Lý Chiến Lược</a>
+                    </p>
+                    <img class="hinhsach" src="~/Images/Images/Sach/KT0003.jpg" alt="Quản lý chiến lược">
+                    <p class="dongia">Đơn giá: <span class="gia">100.000 VNĐ</span></p>
+                    <a href="#"><img class="nutchonmua" src="~/Images/Images/nut_chonmua.gif" alt="Chọn mua"></a>
+                </div>
+
+                <div class="sach">
+                    <p class="tensach">
+                        <a href="Chitietsanpham.html">Căn Bản Về Photoshop CS Tinh Chỉnh Và Xử Lý Màu</a>
+                    </p>
+                    <img class="hinhsach" src="~/Images/Images/Sach/TH002.jpg" alt="Photoshop nâng cao">
+                    <p class="dongia">Đơn giá: <span class="gia">100.000 VNĐ</span></p>
+                    <a href="#"><img class="nutchonmua" src="~/Images/Images/nut_chonmua.gif" alt="Chọn mua"></a>
+                </div>
+
+                <div class="sach">
+                    <p class="tensach">
+                        <a href="Chitietsanpham.html">Visual Basic 2005 - Lập Trình Web</a>
+                    </p>
+                    <img class="hinhsach" src="~/Images/Images/Sach/LTWeb2005.jpg" alt="VB2005">
+                    <p class="dongia">Đơn giá: <span class="gia">50.000 VNĐ</span></p>
+                    <a href="#"><img class="nutchonmua" src="~/Images/Images/nut_chonmua.gif" alt="Chọn mua"></a>
+                </div>
+
+                <div class="sach">
+                    <p class="tensach">
+                        <a href="Chitietsanpham.html">Giáo trình Tin học cơ bản</a>
+                    </p>
+                    <img class="hinhsach" src="~/Images/Images/Sach/THCB.jpg" alt="Tin học cơ bản">
+                    <p class="dongia">Đơn giá: <span class="gia">26.000 VNĐ</span></p>
+                    <a href="#"><img class="nutchonmua" src="~/Images/Images/nut_chonmua.gif" alt="Chọn mua"></a>
+                </div>
+            </div>
+
+        </section>
+
+
+        <!-- Sidebar phải -->
+        <aside class="sidebar right">
+            <h3>User Menu</h3>
+            <ul>
+                <li><a href="Dangnhap.html" class="user-menu-login">Đăng nhập</a></li>
+                <li><a href="Dangky.html" class="user-menu-register">Đăng ký</a></li>
+                <li><a href="#" class="user-menu-cart">Giỏ hàng (Trống)</a></li>
+            </ul>
+            <h3>Featured Books</h3>
+            <div class="featured">
+                <img src="~/Images/Images/Sach/featured1.jpg" alt="Featured 1">
+                <p><a href="#">Song for the Missing</a></p>
+                <span>89.000 VNĐ</span>
+            </div>
+            <div class="featured">
+                <img src="~/Images/Images/Sach/featured2.jpg" alt="Featured 2">
+                <p><a href="#">Courage & Determination</a></p>
+                <span>99.000 VNĐ</span>
+            </div>
+        </aside>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <p>© 2025 - Nhà sách ABC. All Rights Reserved.</p>
+            <p>Thiết kế bởi sinh viên Đại học Thủ Dầu Một</p>
+        </div>
+    </footer>
+    <button id="backToTopBtn" title="Lên đầu trang">▲</button>
+    <script>
+        let mybutton = document.getElementById("backToTopBtn");
+
+        window.onscroll = function () {
+            scrollFunction();
+        };
+
+        function scrollFunction() {
+            if (document.body.scrollTop > 200 || document.documentElement.scrollTop > 200) {
+                mybutton.classList.add("show");
+            } else {
+                mybutton.classList.remove("show");
+            }
+        }
+
+        mybutton.addEventListener("click", function () {
+            window.scrollTo({
+                top: 0,
+                behavior: 'smooth'
+            });
+        });
+    </script>
+</body>
+</html>
